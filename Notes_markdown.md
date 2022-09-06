@@ -72,6 +72,17 @@ Collapsable content some long description here
 
 </br>
 
+### Extra empty line
+
+</br>
+</br>
+</br>
+</br>
+Some text
+</br>
+</br>
+</br>
+
 ### Table
 
 | Syntax | Description |
