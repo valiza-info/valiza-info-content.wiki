@@ -8,3 +8,16 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 </details>
 
 some other info
+
+# Tabs {.tabset}
+## First Tab
+
+Any content here will go into the first tab...
+
+## Second Tab
+
+Any content here will go into the second tab...
+
+## Third Tab
+
+Any content here will go into the third tab...
