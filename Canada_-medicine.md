@@ -2,5 +2,5 @@
 
 ## Неотложная помощь
 * Если вы находитесь в **угрожающей жизни ситуации, позвоните по телефону 9-1-1** из любой точки Канады, чтобы вызвать экстренные службы.
-* Если ваши дети или подростки испытывают стресс и им нужно поговорить, они могут позвонить по бесплатному телефону помощи [детям](https://kidshelpphone.ca/?utm_source=Search&utm_medium=cpc&utm_campaign=ServiceConnections&utm_content=&gclid=EAIaIQobChMIqYeUyeq0-AIVR2xvBB3LsQuVEAAYASAAEgLi1vD_BwE) в любое время и из любой точки Канады.
+* Если ваши дети или подростки испытывают стресс и им нужно поговорить, они могут позвонить по бесплатному телефону [помощи детям](https://kidshelpphone.ca/?utm_source=Search&utm_medium=cpc&utm_campaign=ServiceConnections&utm_content=&gclid=EAIaIQobChMIqYeUyeq0-AIVR2xvBB3LsQuVEAAYASAAEgLi1vD_BwE) в любое время и из любой точки Канады.
 * Если вы думаете о самоубийстве или думаете, что это может быть кто-то другой, есть помощь. Звоните в  Канадскую [службу предотвращения самоубийств](https://www.crisisservicescanada.ca/) в любое время дня и ночи по бесплатному номеру 1-833-456-4566 (в Квебеке: 1-866-277-3553).
