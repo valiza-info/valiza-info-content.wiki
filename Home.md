@@ -1,1 +1,1 @@
-Welcome to the valiza-info-content wiki!
+# Временное хранение контента для Valiza.Info
